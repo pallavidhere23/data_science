@@ -1,0 +1,20 @@
+
+Flask :- Web Framework which is created with the Python Programming language.
+
+Web Server :- Where we deploy our applications
+Example - AWS EC2, Azure App, Apache, ILS
+
+                           We use Protocal WSGI to communicate
+
+                                  Send Request
+Request's -----> Web Server  <---------------------> Web App (Flask Framework)
+                                    Result
+
+WSGI :- Web Server Gateway Interface
+
+Jinja 2 Template Engine :- 
+          Jinja 2 ----> Web Template Engine
+It combines a web template(pages in a web site) with a data source(SQLDB,CSV Sheet, ML Model, Mongodb) to create dynamic web pages.
+
+
+

@@ -1,0 +1,13 @@
+Baisc Commands
+1. Create Enviroment - conda create -p venv python==3.12 
+2. Activate env - conda activate "C:\Users\ISIA1W4\OneDrive - Deere & Co\Desktop\Data Science\Python\venv
+Required
+1. ipykernal - conda install ipykernel
+2. numpy
+3. pandas
+4. matplotlib
+5. seaborn
+6.flask
+7. streamlit
+8.memory profiler
+9. statsmodels

@@ -1,0 +1,8 @@
+,Name,Age,Salary,Department,JoinDate
+0,Alice,25.0,50000.0,HR,2020-01-15
+1,Bob,30.0,60000.0,IT,2019-06-23
+2,Charlie,35.0,,Finance,2018-07-30
+3,David,40.0,80000.0,IT,2021-03-12
+4,Eva,,62000.0,HR,2019-11-01
+5,Frank,28.0,52000.0,,2020-07-07
+6,Grace,33.0,,Finance,

@@ -1,0 +1,42 @@
+1. Program :- Sequence of instructions written in programming languages.
+Example - .exe <- Program -> Browser should work
+
+2. Process :- A Process is simply an instance of a program that is being executed.
+
+|--------------|---------------|-----------|
+| Code Segment | Data Segement |   Heap    |              
+|--------------|---------------|-----------|
+|        Stack         |     Registers     |
+|------------------------------------------|
+|                                          |
+|                                          |
+| -----------------------------------------|
+
+
+Separate Memory Space
+1. One process can't corrupt another process.
+2. I/O Requirements Reserved.
+3. Increased execution time to switch between processes.
+
+3. Thread :- A thread is a unit of execution within the process.
+          Single Threaded Process
+|--------------|---------------|-----------|               
+| Code Segment | Data Segement |   Heap    |              
+|--------------|---------------|-----------|
+|        Stack         |     Registers     |
+|------------------------------------------|
+|                                          |
+|                                          |
+| -----------------------------------------|
+
+        Multi Threaded Process
+
+|--------------|---------------|-----------|
+| Code Segment | Data Segement |   Heap    |              
+|--------------|---------------|-----------|
+| Stack |Registers  | Stack | Registers    |
+|------------------------------------------|
+|                                          |
+|                                          |
+| -----------------------------------------|
+
